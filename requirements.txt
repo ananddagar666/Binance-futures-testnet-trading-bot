@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# The bot uses Python standard-library HTTP and .env handling.
